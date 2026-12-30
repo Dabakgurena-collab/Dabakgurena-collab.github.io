@@ -1,0 +1,348 @@
+
+/* =========================
+   NARA'S MUSIC ROOM
+   Soft Pink & White Theme
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #FFF9FC;
+    color: #55434E;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+.header {
+    background: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px 20px;
+    box-shadow: 0 3px 15px rgba(200, 117, 154, 0.08);
+}
+
+.header h1 {
+    font-family: Georgia, serif;
+    color: #C8759A;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #987D8B;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+nav {
+    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #55434E;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C8759A;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(
+        135deg,
+        #F8DCE8,
+        #FFF9FC,
+        #FCEAF2
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-text {
+    color: #C8759A;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #55434E;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.small-text) {
+    color: #806B77;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #C8759A;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.main-button:hover {
+    background: #A9577E;
+    transform: translateY(-3px);
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #C8759A;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-title h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #55434E;
+    margin: 8px 0;
+}
+
+.section-title span {
+    color: #987D8B;
+    font-size: 13px;
+}
+
+/* FAVORITE SONGS */
+
+.songs-section {
+    padding: 85px 8%;
+}
+
+.song-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.song-card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(200, 117, 154, 0.08);
+    transition: 0.3s;
+}
+
+.song-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(200, 117, 154, 0.15);
+}
+
+.song-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 15px;
+}
+
+.song-card h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-bottom: 15px;
+    color: #55434E;
+}
+
+.song-card button {
+    border: none;
+    background: #F8DCE8;
+    color: #A9577E;
+    padding: 10px 23px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.song-card button:hover {
+    background: #C8759A;
+    color: white;
+}
+
+/* MUSIC PLAYER */
+
+.player-section {
+    background: #F8DCE8;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.player-section > p {
+    color: #A9577E;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.player-section h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 12px 0 25px;
+    color: #55434E;
+}
+
+#youtube-player {
+    max-width: 650px;
+    width: 100%;
+    min-height: 100px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(200, 117, 154, 0.1);
+}
+
+#youtube-player iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+/* MY PLAYLIST */
+
+.playlist-section {
+    padding: 85px 8%;
+}
+
+.playlist-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.playlist-card {
+    background: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 18px;
+    border: 1px solid #F4E1EA;
+    transition: 0.3s;
+}
+
+.playlist-card:hover {
+    background: #FCEAF2;
+    transform: translateY(-5px);
+}
+
+.playlist-card span {
+    font-size: 30px;
+    color: #C8759A;
+}
+
+.playlist-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 12px 0 5px;
+}
+
+.playlist-card p {
+    color: #987D8B;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #FFFFFF;
+    text-align: center;
+    padding: 25px 15px;
+    color: #987D8B;
+    font-size: 12px;
+    border-top: 1px solid #F4E1EA;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .song-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .playlist-container {
+        grid-template-columns: 1fr;
+    }
+
+    .songs-section,
+    .playlist-section {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .song-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+}
