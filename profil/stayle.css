@@ -1,0 +1,374 @@
+
+/* =================================
+   1. PENGATURAN DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #FFF9FC;
+    color: #55434E;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   2. HEADER DAN NAVIGASI
+================================= */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background-color: #F8DCE8;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(190, 120, 150, 0.12);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #A34F76;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #75465C;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C8759A;
+}
+
+
+/* =================================
+   3. HOME / PROFIL UTAMA
+================================= */
+
+.home {
+    min-height: 90vh;
+    padding: 70px 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+
+    background: linear-gradient(
+        135deg,
+        #FFF9FC,
+        #F8DCE8
+    );
+}
+
+.profile-photo {
+    width: 320px;
+    height: 420px;
+    overflow: hidden;
+
+    border: 8px solid white;
+    border-radius: 160px 160px 25px 25px;
+
+    box-shadow: 0 12px 35px rgba(163, 79, 118, 0.20);
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+
+    transition: transform 0.5s;
+}
+
+.profile-photo img:hover {
+    transform: scale(1.04);
+}
+
+.intro {
+    max-width: 500px;
+}
+
+.welcome {
+    color: #C8759A;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.intro h1 {
+    font-family: Georgia, serif;
+    color: #A34F76;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.intro h3 {
+    color: #C8759A;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    margin-bottom: 18px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 27px;
+
+    background-color: #C8759A;
+    color: white;
+
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #A34F76;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   4. PENGATURAN SEMUA SECTION
+================================= */
+
+section {
+    padding: 75px 9%;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #A34F76;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+/* =================================
+   5. ABOUT ME
+================================= */
+
+.about {
+    background-color: white;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+
+    padding: 35px;
+    background-color: #FFF0F6;
+
+    border-radius: 20px;
+    border-left: 5px solid #D98BAD;
+}
+
+.content h3 {
+    color: #A34F76;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+/* =================================
+   6. EDUCATION
+================================= */
+
+.education {
+    background-color: #FFF0F6;
+}
+
+
+/* =================================
+   7. HOBBY DAN DREAMS
+================================= */
+
+.hobby {
+    background-color: white;
+}
+
+.dream {
+    background-color: #FFF0F6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(190, 120, 150, 0.12);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(190, 120, 150, 0.20);
+}
+
+.card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #A34F76;
+    margin-bottom: 12px;
+}
+
+.education .card {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* =================================
+   8. MOTIVATION
+================================= */
+
+.motivation {
+    background-color: white;
+    text-align: center;
+}
+
+.motivation .card {
+    max-width: 800px;
+    margin: auto;
+    background-color: #FFF0F6;
+}
+
+.motivation .card p {
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   9. FOOTER
+================================= */
+
+footer {
+    background-color: #F8DCE8;
+    color: #75465C;
+
+    text-align: center;
+    padding: 30px 15px;
+
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =================================
+   10. RESPONSIVE / TAMPILAN HP
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        padding: 50px 7%;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .profile-photo {
+        width: 240px;
+        height: 320px;
+    }
+
+    .intro h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+
+    .content {
+        padding: 25px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .intro h1 {
+        font-size: 31px;
+    }
+
+    .profile-photo {
+        width: 210px;
+        height: 280px;
+    }
+}
