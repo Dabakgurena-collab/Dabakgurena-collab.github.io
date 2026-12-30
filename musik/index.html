@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nara's Music Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Nara's Music Room</h1>
+        <p>A little place for my favorite melodies ♡</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#songs">Favorite Songs</a>
+            <a href="#playlist">My Playlist</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-text">WELCOME TO MY MUSIC ROOM</p>
+            <h2>Music is where<br>my feelings live.</h2>
+            <p>
+                Every song has its own story.
+                Some are just melodies, some become memories.
+            </p>
+            <a href="#songs" class="main-button">Explore My Songs</a>
+        </div>
+    </section>
+
+    <!-- FAVORITE SONGS -->
+    <section class="songs-section" id="songs">
+        <div class="section-title">
+            <p>MY COLLECTION</p>
+            <h2>Favorite Songs</h2>
+            <span>Little melodies I love ♡</span>
+        </div>
+
+        <div class="song-container">
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Training+Season"
+                     alt="Training Season">
+                <h3>Training Season</h3>
+                <button onclick="playSong('training')">Play Song ♫</button>
+            </div>
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Paparazzi"
+                     alt="Paparazzi">
+                <h3>Paparazzi</h3>
+                <button onclick="playSong('paparazzi')">Play Song ♫</button>
+            </div>
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Obsessed"
+                     alt="Obsessed">
+                <h3>Obsessed</h3>
+                <button onclick="playSong('obsessed')">Play Song ♫</button>
+            </div>
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Sial"
+                     alt="Sial">
+                <h3>Sial</h3>
+                <button onclick="playSong('sial')">Play Song ♫</button>
+            </div>
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Teh+Hijau"
+                     alt="Teh Hijau">
+                <h3>Teh Hijau</h3>
+                <button onclick="playSong('teh-hijau')">Play Song ♫</button>
+            </div>
+
+            <div class="song-card">
+                <img src="https://placehold.co/300x300/F8DCE8/55434E?text=Nona+Kaka+Sayang"
+                     alt="Nona Kaka Sayang">
+                <h3>Nona Kaka Sayang</h3>
+                <button onclick="playSong('nona-kaka')">Play Song ♫</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MUSIC PLAYER -->
+    <section class="player-section">
+        <p>NOW PLAYING</p>
+        <h2 id="song-title">Choose Your Favorite Song ♡</h2>
+
+        <div id="youtube-player">
+            <p>Your music will appear here.</p>
+        </div>
+    </section>
+
+    <!-- PLAYLIST -->
+    <section class="playlist-section" id="playlist">
+        <div class="section-title">
+            <p>MY MUSIC MOOD</p>
+            <h2>My Playlist</h2>
+        </div>
+
+        <div class="playlist-container">
+            <div class="playlist-card">
+                <span>♡</span>
+                <h3>Soft Mood</h3>
+                <p>For peaceful moments.</p>
+            </div>
+
+            <div class="playlist-card">
+                <span>♫</span>
+                <h3>Favorite Vibes</h3>
+                <p>Songs I never get tired of.</p>
+            </div>
+
+            <div class="playlist-card">
+                <span>✧</span>
+                <h3>Late Night</h3>
+                <p>Melodies for quiet nights.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with ♡ by Nara</p>
+        <p>© 2026 Nara's Music Room</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
