@@ -1,0 +1,508 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #d9a9b9;
+    --soft-pink: #f8e9ee;
+    --cream: #fffaf7;
+    --white: #ffffff;
+    --brown: #5b484d;
+    --muted: #907c81;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+    line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+    background: rgba(255,250,247,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #f1e1e6;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--brown);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(120deg, #fffaf7, #f8e9ee);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle,
+.section-label {
+    color: #bd879b;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #c68da3;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 440px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--pink);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b97e94;
+    transform: translateY(-3px);
+}
+
+.photo-frame {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px #d9a9b933;
+    text-align: center;
+    transform: rotate(3deg);
+}
+
+.photo-placeholder {
+    width: 260px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4dce5;
+    color: #ae7e90;
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+}
+
+.photo-frame p {
+    padding-top: 10px;
+    font-family: 'Playfair Display', serif;
+    color: var(--muted);
+}
+
+/* GENERAL SECTION */
+
+.section {
+    padding: 90px 10%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.alternate {
+    background: #f9edf1;
+    max-width: none;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 40px;
+    color: var(--brown);
+}
+
+/* ABOUT */
+
+.about-card {
+    max-width: 850px;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px #d9a9b91a;
+}
+
+.about-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.personal-data {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #f0e1e6;
+}
+
+.personal-data a {
+    color: #b77d94;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* EDUCATION */
+
+.timeline {
+    max-width: 750px;
+    border-left: 2px solid var(--pink);
+    margin-left: 15px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 25px;
+    padding: 15px 25px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: var(--pink);
+    border-radius: 50%;
+    position: absolute;
+    left: -7px;
+    top: 28px;
+}
+
+.timeline-item span {
+    font-family: 'Playfair Display', serif;
+    color: #c68da3;
+    font-size: 24px;
+}
+
+.timeline-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.timeline-item p,
+.timeline-item small {
+    color: var(--muted);
+}
+
+/* ORGANIZATION */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--pink);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+}
+
+.number {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #d5a5b5;
+}
+
+.info-card h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* COMPETITION */
+
+.competition-list {
+    max-width: 800px;
+}
+
+.competition-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.competition-item span {
+    color: #c68da3;
+    font-size: 20px;
+}
+
+/* THINGS I LOVE */
+
+.love-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.love-card {
+    background: #f9edf1;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.love-card:hover {
+    transform: translateY(-5px);
+    background: #f3dce5;
+}
+
+.love-card p {
+    font-size: 13px;
+    margin-top: 10px;
+    color: var(--brown);
+}
+
+/* FUN FACTS */
+
+.facts-container {
+    max-width: 850px;
+}
+
+.fact {
+    background: white;
+    padding: 20px 25px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.fact:hover {
+    transform: translateX(5px);
+}
+
+.fact span {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #c68da3;
+    font-weight: bold;
+}
+
+/* DREAMS */
+
+.dream-card {
+    background: white;
+    max-width: 850px;
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #d9a9b91a;
+}
+
+.dream-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.dream-card p {
+    color: var(--muted);
+}
+
+.dream-quote {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f9edf1;
+    border-left: 3px solid var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f4e2e9;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    max-width: 500px;
+    margin: 0 auto 20px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    color: #b77d94;
+    margin-bottom: 30px;
+}
+
+footer small {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .love-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .section-title {
+        font-size: 35px;
+    }
+
+    .photo-placeholder {
+        width: 230px;
+        height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about-card,
+    .dream-card {
+        padding: 25px;
+    }
+
+    .fact {
+        padding: 15px;
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .love-grid {
+        gap: 12px;
+    }
+}
