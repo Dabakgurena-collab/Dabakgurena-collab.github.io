@@ -1,4 +1,8 @@
 
+/* =========================
+   BASIC SETTINGS
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,36 +11,57 @@
 }
 
 :root {
-    --pink: #d9a9b9;
-    --soft-pink: #f8e9ee;
-    --cream: #fffaf7;
-    --white: #ffffff;
-    --brown: #5b484d;
-    --muted: #907c81;
+    --pink: #EABCCB;
+    --soft-pink: #FCEEF3;
+    --light-pink: #F6DCE6;
+    --white: #FFFFFF;
+    --brown: #634B55;
+    --muted: #967E88;
+    --dark-pink: #BD879B;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: var(--cream);
+    background: var(--white);
     color: var(--brown);
     line-height: 1.8;
 }
 
-/* NAVIGATION */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+.section {
+    padding: 100px 10%;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
 
 header {
     width: 100%;
-    background: rgba(255,250,247,0.95);
+    background: rgba(255, 255, 255, 0.96);
     position: sticky;
     top: 0;
-    z-index: 100;
-    border-bottom: 1px solid #f1e1e6;
+    z-index: 1000;
+    border-bottom: 1px solid #f4dce5;
 }
 
 .navbar {
-    max-width: 1150px;
+    max-width: 1200px;
     margin: auto;
-    padding: 18px 30px;
+    padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -44,396 +69,527 @@ header {
 
 .logo {
     font-family: 'Playfair Display', serif;
-    font-size: 28px;
-    font-weight: bold;
+    font-size: 30px;
+    font-weight: 700;
     color: var(--brown);
-    text-decoration: none;
 }
 
 .logo span {
-    color: var(--pink);
+    color: var(--dark-pink);
 }
 
 .nav-links {
     display: flex;
-    gap: 22px;
-    list-style: none;
+    gap: 25px;
+    align-items: center;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: var(--brown);
     font-size: 12px;
+    color: var(--brown);
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: var(--pink);
+    color: var(--dark-pink);
 }
 
-/* HERO */
 
-.hero {
-    min-height: 600px;
-    padding: 90px 10%;
+/* =========================
+   HOME
+========================= */
+
+.home {
+    min-height: 90vh;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 50px;
-    background: linear-gradient(120deg, #fffaf7, #f8e9ee);
+    align-items: center;
+    gap: 60px;
+    background: var(--soft-pink);
 }
 
-.hero-content {
+.home-content {
     max-width: 600px;
 }
 
-.subtitle,
-.section-label {
-    color: #bd879b;
-    font-size: 11px;
-    letter-spacing: 3px;
+.small-title {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--dark-pink);
     font-weight: 600;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-.hero h1 {
+.home h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 5vw, 60px);
+    font-size: clamp(45px, 6vw, 75px);
     line-height: 1.2;
     margin-bottom: 15px;
 }
 
-.hero h1 span {
-    color: #c68da3;
+.home h1 span,
+.section-heading h2 span,
+.dream-content h2 span {
+    color: var(--dark-pink);
 }
 
-.hero h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 400;
+.home h3 {
+    font-size: 18px;
+    font-weight: 500;
     margin-bottom: 20px;
 }
 
-.hero-description {
+.home-description {
     color: var(--muted);
-    max-width: 440px;
+    font-size: 14px;
+    max-width: 430px;
     margin-bottom: 30px;
 }
 
-.btn {
+.main-button {
     display: inline-block;
-    background: var(--pink);
+    padding: 13px 28px;
+    background: var(--dark-pink);
     color: white;
-    padding: 12px 25px;
     border-radius: 30px;
-    text-decoration: none;
     font-size: 13px;
     transition: 0.3s;
 }
 
-.btn:hover {
-    background: #b97e94;
+.main-button:hover {
+    background: var(--brown);
     transform: translateY(-3px);
+}
+
+
+/* PROFILE PHOTO */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .photo-frame {
     background: white;
-    padding: 15px;
-    border-radius: 15px;
-    box-shadow: 0 15px 40px #d9a9b933;
+    padding: 15px 15px 20px;
+    border: 1px solid #f0d4df;
+    box-shadow: 0 15px 40px rgba(189, 135, 155, 0.15);
+    transform: rotate(2deg);
     text-align: center;
-    transform: rotate(3deg);
 }
 
-.photo-placeholder {
+.profile-photo {
     width: 260px;
     height: 320px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #f4dce5;
-    color: #ae7e90;
-    font-family: 'Playfair Display', serif;
-    font-size: 100px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 5px;
 }
 
 .photo-frame p {
-    padding-top: 10px;
+    margin-top: 12px;
     font-family: 'Playfair Display', serif;
-    color: var(--muted);
+    font-style: italic;
+    color: var(--dark-pink);
 }
 
-/* GENERAL SECTION */
 
-.section {
-    padding: 90px 10%;
-    max-width: 1400px;
-    margin: auto;
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
 }
 
-.alternate {
-    background: #f9edf1;
-    max-width: none;
+.section-heading p {
+    color: var(--dark-pink);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
 }
 
-.section-title {
+.section-heading h2 {
     font-family: 'Playfair Display', serif;
     font-size: 42px;
-    margin-bottom: 40px;
-    color: var(--brown);
 }
 
-/* ABOUT */
 
-.about-card {
-    max-width: 850px;
-    padding: 40px;
+/* =========================
+   ABOUT ME
+========================= */
+
+.about {
     background: white;
-    border-radius: 15px;
-    box-shadow: 0 10px 35px #d9a9b91a;
 }
 
-.about-card h3 {
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.about-text h3,
+.personal-info h3 {
     font-family: 'Playfair Display', serif;
     font-size: 25px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-.about-card p {
+.about-text p {
+    font-size: 14px;
     color: var(--muted);
     margin-bottom: 18px;
 }
 
-.personal-data {
-    margin-top: 30px;
-    padding-top: 20px;
-    border-top: 1px solid #f0e1e6;
+.personal-info {
+    background: var(--soft-pink);
+    padding: 30px;
+    border-radius: 15px;
 }
 
-.personal-data a {
-    color: #b77d94;
-    text-decoration: none;
-    overflow-wrap: anywhere;
+.info-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #ebd1dc;
 }
 
-/* EDUCATION */
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item span {
+    font-size: 11px;
+    color: var(--dark-pink);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-item p {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education {
+    background: var(--soft-pink);
+}
 
 .timeline {
     max-width: 750px;
+    margin: auto;
     border-left: 2px solid var(--pink);
-    margin-left: 15px;
+    padding-left: 30px;
 }
 
 .timeline-item {
-    display: flex;
-    gap: 25px;
-    padding: 15px 25px;
     position: relative;
+    margin-bottom: 35px;
 }
 
-.timeline-item::before {
-    content: "";
-    width: 12px;
-    height: 12px;
-    background: var(--pink);
-    border-radius: 50%;
+.timeline-dot {
     position: absolute;
-    left: -7px;
-    top: 28px;
+    width: 13px;
+    height: 13px;
+    background: var(--dark-pink);
+    border-radius: 50%;
+    left: -38px;
+    top: 8px;
 }
 
-.timeline-item span {
+.timeline-content {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(189, 135, 155, 0.08);
+}
+
+.timeline-content h3 {
     font-family: 'Playfair Display', serif;
-    color: #c68da3;
-    font-size: 24px;
+    font-size: 19px;
 }
 
-.timeline-item h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
-}
-
-.timeline-item p,
-.timeline-item small {
+.timeline-content p {
+    font-size: 12px;
     color: var(--muted);
 }
 
-/* ORGANIZATION */
 
-.card-grid {
+/* =========================
+   ORGANIZATION
+========================= */
+
+.experience {
+    background: white;
+}
+
+.card-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.info-card {
-    padding: 30px;
-    background: white;
+.experience-card {
+    padding: 35px 25px;
+    background: var(--soft-pink);
     border-radius: 12px;
-    border-bottom: 4px solid var(--pink);
     transition: 0.3s;
 }
 
-.info-card:hover {
-    transform: translateY(-7px);
+.experience-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(189, 135, 155, 0.15);
 }
 
-.number {
+.card-number {
     font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    color: #d5a5b5;
+    font-size: 35px;
+    color: var(--dark-pink);
+    margin-bottom: 15px;
 }
 
-.info-card h3 {
+.experience-card h3 {
     font-family: 'Playfair Display', serif;
-    margin: 15px 0;
     font-size: 20px;
+    margin-bottom: 10px;
 }
 
-.info-card p {
+.experience-card p {
+    font-size: 12px;
     color: var(--muted);
-    font-size: 13px;
 }
 
-/* COMPETITION */
+
+/* =========================
+   COMPETITION
+========================= */
+
+.competition {
+    background: var(--soft-pink);
+}
 
 .competition-list {
     max-width: 800px;
+    margin: auto;
 }
 
 .competition-item {
     display: flex;
-    gap: 20px;
-    padding: 20px;
+    align-items: center;
+    gap: 25px;
+    padding: 23px;
     background: white;
-    margin-bottom: 15px;
     border-radius: 10px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.competition-item:hover {
+    transform: translateX(7px);
 }
 
 .competition-item span {
-    color: #c68da3;
-    font-size: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--dark-pink);
 }
 
-/* THINGS I LOVE */
+.competition-item p {
+    font-size: 14px;
+}
 
-.love-grid {
+
+/* =========================
+   FUN FACTS
+========================= */
+
+.facts {
+    background: white;
+}
+
+.facts-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-.love-card {
-    background: #f9edf1;
-    padding: 30px 15px;
-    text-align: center;
+.fact-card {
+    background: var(--soft-pink);
+    padding: 25px;
     border-radius: 12px;
-    font-size: 30px;
+    min-height: 150px;
+    transition: 0.3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-5px);
+    background: var(--light-pink);
+}
+
+.fact-card span {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+.fact-card p {
+    font-size: 13px;
+    color: var(--brown);
+}
+
+
+/* =========================
+   THINGS I LOVE
+========================= */
+
+.love {
+    background: var(--soft-pink);
+}
+
+.love-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.love-card {
+    text-align: center;
+    background: white;
+    padding: 35px 20px;
+    border-radius: 12px;
     transition: 0.3s;
 }
 
 .love-card:hover {
-    transform: translateY(-5px);
-    background: #f3dce5;
+    transform: translateY(-7px);
+}
+
+.love-icon {
+    font-size: 35px;
+    color: var(--dark-pink);
+    margin-bottom: 15px;
+}
+
+.love-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .love-card p {
-    font-size: 13px;
-    margin-top: 10px;
-    color: var(--brown);
-}
-
-/* FUN FACTS */
-
-.facts-container {
-    max-width: 850px;
-}
-
-.fact {
-    background: white;
-    padding: 20px 25px;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
+    font-size: 12px;
     color: var(--muted);
-    transition: 0.3s;
 }
 
-.fact:hover {
-    transform: translateX(5px);
-}
 
-.fact span {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    color: #c68da3;
-    font-weight: bold;
-}
+/* =========================
+   DREAMS
+========================= */
 
-/* DREAMS */
-
-.dream-card {
+.dreams {
     background: white;
-    max-width: 850px;
-    padding: 45px;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px #d9a9b91a;
+    text-align: center;
 }
 
-.dream-card h3 {
+.dream-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.dream-content h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 30px;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.dream-content > p:not(.small-title) {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.dream-tags {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.dream-tags span {
+    background: var(--soft-pink);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    color: var(--dark-pink);
+}
+
+
+/* =========================
+   CLOSING
+========================= */
+
+.closing {
+    background: var(--soft-pink);
+    text-align: center;
+}
+
+.closing-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.closing-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
     margin-bottom: 20px;
 }
 
-.dream-card p {
-    color: var(--muted);
-}
-
-.dream-quote {
-    margin-top: 30px;
-    padding: 20px;
-    background: #f9edf1;
-    border-left: 3px solid var(--pink);
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 65px 20px;
-    background: #f4e2e9;
-}
-
-footer h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-footer p {
-    max-width: 500px;
-    margin: 0 auto 20px;
+.closing-content > p:not(.small-title) {
     color: var(--muted);
     font-size: 13px;
 }
 
-footer h3 {
+.signature {
     font-family: 'Playfair Display', serif;
-    color: #b77d94;
-    margin-bottom: 30px;
+    font-size: 22px !important;
+    color: var(--dark-pink) !important;
+    margin-top: 30px;
+    font-style: italic;
 }
 
-footer small {
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
     font-size: 11px;
-    color: var(--muted);
+    margin: 3px;
+    opacity: 0.85;
 }
 
-/* RESPONSIVE */
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
 
 @media (max-width: 850px) {
 
@@ -443,66 +599,82 @@ footer small {
     }
 
     .nav-links {
-        flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
+        flex-wrap: wrap;
+        gap: 12px 18px;
     }
 
-    .hero {
-        flex-direction: column;
+    .home {
+        flex-direction: column-reverse;
         text-align: center;
-        padding: 65px 7%;
+        padding-top: 70px;
     }
 
-    .hero-description {
-        margin-left: auto;
-        margin-right: auto;
+    .home-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
-    .card-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .love-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .section {
-        padding: 65px 7%;
-    }
-
-    .section-title {
-        font-size: 35px;
-    }
-
-    .photo-placeholder {
+    .profile-photo {
         width: 230px;
         height: 280px;
     }
-}
 
-@media (max-width: 480px) {
-
-    .nav-links a {
-        font-size: 10px;
+    .about-container {
+        grid-template-columns: 1fr;
     }
 
-    .hero h1 {
-        font-size: 38px;
+    .card-container {
+        grid-template-columns: 1fr 1fr;
     }
 
-    .about-card,
-    .dream-card {
-        padding: 25px;
-    }
-
-    .fact {
-        padding: 15px;
-        gap: 12px;
-        font-size: 12px;
+    .facts-grid {
+        grid-template-columns: 1fr 1fr;
     }
 
     .love-grid {
-        gap: 12px;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .home h1 {
+        font-size: 45px;
+    }
+
+    .home h3 {
+        font-size: 16px;
+    }
+
+    .card-container,
+    .facts-grid,
+    .love-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dream-content h2 {
+        font-size: 34px;
+    }
+
+    .closing-content h2 {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
     }
 }
